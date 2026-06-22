@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Clientes</h1>
+
+        <!-- FORMULÁRIO DE CADASTRO -->
+        <section class="formulario">
+            <h2>Ficha de Cadastro</h2>
+
+            <input 
+                type="text" 
+                id="nome" 
+                placeholder="Digite o seu nome"
+            >
+
+            <input 
+                type="email" 
+                id="email" 
+                placeholder="Digite um e-mail válido"
+            >
+
+            <button id="btn-cadastrar">Cadastrar Cliente</button>
+
+        </section>
+
+        <!-- ÁREA DE LISTAGEM -->
+        <section class="listagem">
+            <h2>Clientes Cadastrados</h2>
+
+            <ul id="lista-clientes">
+                <!-- Os clientes serão inseridos aqui pelo JavaScript -->
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
